@@ -1,377 +1,85 @@
 <div align="center">
-  <!-- Animated Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=Shivam%20Singh&fontSize=90&fontAlignY=35&animation=twinkling&desc=Sr.%20Software%20Engineer%20|%20Full-Stack%20Developer%20|%20AWS%20Specialist&descSize=25&descAlignY=60" />
-  
-  <!-- Typing Animation -->
-  <div align="center">
-        <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&duration=2000&pause=500&color=00D8FF&background=0D111700&center=true&vCenter=true&multiline=true&width=800&height=200&lines=👋+Welcome+to+my+Digital+Universe;🚀+Senior+Full-Stack+Engineer;⚡+Building+Systems+at+Scale;🎯+4%2B+Years+of+Innovation;💡+50K%2B+Users+%7C+99.9%25+Uptime" />
-  </div>
-  
-  <!-- Animated GIF -->
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="400" height="300" />
-  
-  <!-- Animated Divider -->
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d5c,100:00d4ff&height=220&section=header&text=Shivam%20Singh&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Technical%20Lead%20%C2%B7%20Backend%20and%20Full%20Stack%20%C2%B7%20Node.js%2C%20NestJS%2C%20AWS&descSize=20&descAlignY=60&animation=fadeIn" alt="Shivam Singh" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=720&lines=Real-money+game+backends+and+operator+wallets;Payments%2C+queues+and+locks+that+land+exactly+once;Serverless+pipelines+on+AWS;React+front+ends+when+the+product+needs+them" alt="What I build" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-00d4ff?style=for-the-badge&logo=vercel&logoColor=black)](https://shivamsinghportfoliov2.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamsingh4458/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivamsingh4458@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SHIVAMSINGH4458)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/shivam-singh-au17/)
+
 </div>
 
-<!-- About Section with Animation -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40">
-  About Me
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40">
-</h2>
+## About me
 
-**Senior Full-Stack Engineer** with **4+ years** of experience architecting and deploying **enterprise-grade applications** that serve **50K+ concurrent users** with **99.9% uptime**.
+I build backends where a mistake costs real money: operator wallets, bets and refunds, payment providers, and the queues and locks that make each of those happen exactly once.
 
-### 💼 Current Role & Expertise
-- 🎯 **Sr. Software Engineer** at Pixentech PVT. LTD.
-- 🏗️ **Microservices Architect** - Built 9+ production microservices
-- ☁️ **AWS Cloud Specialist** - Certified in modern cloud-native solutions
-- 🎮 **Gaming Platform Expert** - Real-time systems with sub-200ms latency
-- 📈 **Performance Optimizer** - Reduced deployment time by 80% and operational costs by 30%
+I have been doing this for five years, mostly in Node.js, NestJS and TypeScript on AWS, with React when a product needs its front end too. I started in 2021 on a tax services marketplace, built a college admissions backend, then moved to serverless FinTech. Since July 2024 I have been at **Pixentech** in Hyderabad building real-money gaming systems, and I have been a **Technical Lead** there since April 2026.
 
-### 🎯 Professional Highlights
-- 🏆 **3x GitHub Pull Shark Award** recipient
-- 🌟 **10+ Open Source Projects** contributor
-- 🚀 **99.9% System Uptime** achievement across production environments
-- 💰 **35% Performance Improvements** through optimization strategies
-- 🔒 **ISO 27001 Compliance** expertise in enterprise security
+- **Now:** tech lead on a real-money football strategy game, where I own the progression side (challenges, store, leagues, rewards, weekly leaderboards) and built operator wallet integrations.
+- **On the side:** tools for AI-assisted work, like [cloudwatch-mcp](https://github.com/shivam-singh-au17/cloudwatch-mcp), an MCP server that gives AI agents read-only access to CloudWatch logs.
+- **Looking for:** backend or full-stack roles where correctness and scale matter.
 
-<div align="center">
-  <!-- Animated Snake -->
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+## Selected work
 
-<div align="center">
-  <!-- Professional Summary Cards -->
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2000&pause=500&color=FF6B6B&width=400&lines=Senior+Full-Stack+Engineer;4%2B+Years+Experience;Enterprise+Applications+Expert;50K%2B+Concurrent+Users;99.9%25+System+Uptime" alt="Profile Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2000&pause=500&color=4ECDC4&width=400&lines=Microservices+Architect;AWS+Cloud+Specialist;Gaming+Platform+Expert;Sub-200ms+Latency+Systems;Performance+Optimization+Master" alt="Expertise" />
-      </td>
-    </tr>
-  </table>
-</div>
+Most of this is company code, so the repositories are private. Each product has a full case study (system map, decisions, what broke and how I fixed it) on my [portfolio](https://shivamsinghportfoliov2.vercel.app/).
 
-<!-- Professional Highlights with Icons -->
-<div align="center">
-  <h3>🎯 Professional Highlights</h3>
-  <table>
-    <tr>
-      <td align="center">🏆<br><b>3x GitHub<br>Pull Shark</b></td>
-      <td align="center">🌟<br><b>10+ Open Source<br>Projects</b></td>
-      <td align="center">🚀<br><b>99.9% System<br>Uptime</b></td>
-      <td align="center">💰<br><b>35% Performance<br>Improvements</b></td>
-      <td align="center">🔒<br><b>ISO 27001<br>Compliance</b></td>
-    </tr>
-  </table>
-</div>
+| Product | What I did | Stack |
+| --- | --- | --- |
+| **Football strategy betting game**<br><sub>Pixentech · 2024 to now</sub> | Players build a squad, get matched, bet and watch the match live. I own progression end to end, built operator wallet integrations in the RGS, and built most of the back office's bridge to the game. 970+ of my commits across 10 NestJS apps and 4 GraphQL subgraphs. | NestJS, Apollo Federation, Socket.io, MongoDB, Redis, BullMQ, Redlock, AWS ECS, Pulumi |
+| **Slot game platform**<br><sub>Pixentech · 2024 to 2026</sub> | Started the slot engine and built the first version of 14 of its 20 games. Built the first operator wallet integration, back-office reporting and roles, and most of the back office for a second operator group. | NestJS, Express 5, MongoDB, Redis, BullMQ, React 18, TanStack Query |
+| **Restaurant payments platform**<br><sub>Client project · 2026</sub> | Guests scan a table QR and pay the bill in full, split or a custom amount. Integrated 4 payment providers end to end and wrote 6 sweeps that recover stuck payments. Started all 3 apps. | NestJS, Prisma, PostgreSQL, Redis, Socket.io, React 19 |
+| **Options flow analytics**<br><sub>Cidroy · 2023</sub> | Serverless pipeline that takes in US options trades, classifies each one and keeps live aggregates for a paid app. 162 Lambda functions, 72 SQS queues and 32 sharded tables in one SAM template. | AWS Lambda, SAM, DynamoDB, SQS, EventBridge, Cognito, Stripe |
+| **Cart distribution backend**<br><sub>Cidroy · 2023 to 2024</sub> | Backend for a network of street carts: stock transfers, automatic restocking, audits, a money and stock ledger, incentives, and alerts over push, WhatsApp and email. 414 routes and 29 scheduled jobs. | AdonisJS 5, TypeScript, MySQL, MongoDB, Redis |
+| **Tax services marketplace**<br><sub>Ariantech · 2021 to 2022</sub> | Customers buy GST, TDS or ITR work and providers deliver it in milestones. Services API with 514 endpoints, the admin panel, the public website, and the admin side of a business credit platform. | Node.js, Express, MongoDB, PostgreSQL, Angular, React |
+| **College admissions backend**<br><sub>Develearn · 2022</sub> | Multi-tenant admissions: application forms, document checks, merit lists, seat allocation, fees in instalments and a daily collection report. 197 endpoints. | Node.js, TypeScript, Express, MongoDB, Razorpay, Jest |
 
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+**Personal projects**
 
-<!-- Tech Stack Section with Animations -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">
-  Comprehensive Tech Arsenal
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">
-</h2>
+- **[cloudwatch-mcp](https://github.com/shivam-singh-au17/cloudwatch-mcp):** MCP server that lets Claude, Cursor or VS Code search CloudWatch errors and draft bug reports with read-only access.
+- **Postoryx:** a reading and writing platform I rebuilt alone in 2026: rich text editor, feed, claps, comments, reading lists and paid memberships with a paywall, Razorpay and PDF invoices. Code is private.
+- **[Shravasti travel blog](https://shivam-singh-au17.github.io/shravasti-by-shivam-singh/):** plain HTML and CSS, one of my first projects, redesigned in 2025.
+- **[First portfolio](https://shivamsinghportfolio.vercel.app/):** my first React site from 2021, kept up to date since.
 
-<!-- Frontend Technologies -->
-<div align="center">
-  <h3>🎨 Frontend Technologies</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,bootstrap,sass,tailwind,graphql&theme=dark&perline=5" alt="Frontend Skills" />
-  
-  <h3>⚡ Backend Technologies</h3>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,graphql&theme=dark&perline=5" alt="Backend Skills" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=jest,npm&theme=dark&perline=5" alt="Backend Tools" />
-  
-  <h3>🗄️ Database Technologies</h3>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,dynamodb&theme=dark&perline=5" alt="Database Skills" />
-  
-  <h3>☁️ Cloud & DevOps Arsenal</h3>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,gitlab&theme=dark&perline=6" alt="Cloud & DevOps" />
-  
-  <h3>🔧 Development Tools</h3>
-  <img src="https://skillicons.dev/icons?i=vscode,postman,figma&theme=dark&perline=5" alt="Development Tools" />
-</div>
+## Experience
 
-<!-- Animated Wave -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=0,2,2,5,30&height=100&section=header" />
+| Role | Company | When |
+| --- | --- | --- |
+| **Technical Lead** | Pixentech Pvt. Ltd., Hyderabad | Apr 2026 to now |
+| Software Developer | Pixentech Pvt. Ltd., Hyderabad | Jul 2024 to Mar 2026 |
+| Backend Engineer | Cidroy Technologies LLP, remote | Jan 2023 to Feb 2024 |
+| Junior Back-End Developer | Develearn Technologies, remote | Feb 2022 to Dec 2022 |
+| Full-Stack Developer | Ariantech Solutions, remote | Jan 2021 to Feb 2022 |
 
-<!-- Experience Section -->
-<h2 align="center">
-  🎯 Professional Experience 🎯
-</h2>
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,js,express,graphql,mongodb,postgres,mysql,redis,dynamodb,prisma&perline=12" alt="Backend and databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,sass,aws,docker,git,github,bitbucket,postman,jest&perline=13" alt="Frontend, cloud and tools" />
+</p>
+
+Also in daily use: BullMQ, Redlock, Socket.io, Apollo Federation, AWS Lambda, SQS, ECS Fargate, SAM and Pulumi, TanStack Query, Zod, Playwright, and Claude Code with MCP servers.
+
+## How I work
+
+- **Correctness before cleverness.** When money moves, every operation is idempotent, validated and leaves an audit trail.
+- **Design for the bad day.** Timeouts, retries and half-finished work are part of the design, not an afterthought.
+- **Code is the source of truth.** I read the code and trace the request before I change anything.
+- **Lead by shipping.** I review, plan and mentor, and I still own features from schema to deploy.
+
+## GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=shivam-singh-au17&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivam-singh-au17&theme=tokyonight" alt="GitHub stats" height="165" />
+</p>
 
 <div align="center">
-  
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <div>
-          <h4>🚀 2024 - Present</h4>
-          <h3>Sr. Software Engineer</h3>
-          <p><strong>Pixentech PVT. LTD.</strong></p>
-          <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=10&duration=2000&color=58A6FF&width=200&lines=9%2B+Microservices;50K%2B+Users;Gaming+Platform;Real-time+Systems" />
-        </div>
-      </td>
-      <td align="center" width="25%">
-        <div>
-          <h4>⚡ 2023 - 2024</h4>
-          <h3>Back-End Developer</h3>
-          <p><strong>Cidroy Infotech</strong></p>
-          <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=10&duration=2000&color=4ECDC4&width=200&lines=Retail+Automation;30%25+Time+Reduction;WhatsApp+Integration;Performance+Optimization" />
-        </div>
-      </td>
-      <td align="center" width="25%">
-        <div>
-          <h4>🌐 2022 - 2023</h4>
-          <h3>Full-Stack Developer</h3>
-          <p><strong>Ariantech Solutions</strong></p>
-          <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=10&duration=2000&color=FFD93D&width=200&lines=SaaS+Platforms;OAuth+2.0;JWT+Security;API+Optimization" />
-        </div>
-      </td>
-      <td align="center" width="25%">
-        <div>
-          <h4>🎓 2021 - 2022</h4>
-          <h3>Junior Developer</h3>
-          <p><strong>DeveLearn Institute</strong></p>
-          <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=10&duration=2000&color=6BCF7F&width=200&lines=Financial+Platforms;MERN+Stack;CI%2FCD+Pipeline;10K%2B+Users" />
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
 
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://komarev.com/ghpvc/?username=shivam-singh-au17&label=Profile%20views&color=00d4ff&style=flat" alt="Profile views" />
 
-<!-- Projects Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="35">
-  Featured Projects Portfolio
-  <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="35">
-</h2>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0b3d5c,100:0d1117&height=110&section=footer" alt="" />
 
-<div align="center">
-  <!-- Project Cards -->
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <h3>🏍️ ONN Bikes V-2.0</h3>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2000&color=58A6FF&width=400&lines=Full-Stack+Rental+Platform;45%25+Booking+Efficiency+Increase;1000%2B+Concurrent+Queries;%3C300ms+Latency+Achievement" alt="ONN Bikes" />
-        <br>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" />
-      </td>
-      <td align="center" width="50%">
-        <h3>✍️ Medium Clone</h3>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2000&color=FF6B6B&width=400&lines=Scalable+Blogging+Platform;1000%2B+Concurrent+Readers;Real-time+Content+Delivery;Rich+Text+Editor" alt="Medium Clone" />
-        <br>
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <h3>🏍️ ONN Bikes V-1.0</h3>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2000&color=4ECDC4&width=400&lines=Frontend+Showcase;Responsive+Design;Interactive+Templates;Modern+UI%2FUX" alt="ONN Bikes V1" />
-        <br>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      </td>
-      <td align="center" width="50%">
-        <h3>🎬 Animoto Clone</h3>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2000&color=FFD93D&width=400&lines=Video+Creation+Platform;Template+Gallery;Pricing+Integration;Professional+UI" alt="Animoto Clone" />
-        <br>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Achievements Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeKMJO/giphy.gif" width="35">
-  Key Achievements & Certifications
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeKMJO/giphy.gif" width="35">
-</h2>
-
-<div align="center">
-  <!-- Animated Badges -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&color=FF6B6B&center=true&width=800&lines=🏆+3x+GitHub+Pull+Shark+Award;🌟+10%2B+Open+Source+Contributions;🎯+99.9%25+System+Uptime+Achievement;📈+50K%2B+Concurrent+Users+Supported;🚀+80%25+Deployment+Time+Reduction" alt="Achievements" />
-  
-  <br><br>
-  
-  <!-- Certification Badges -->
-  [![Microservices](https://img.shields.io/badge/Certified-Microservices%20with%20Node.js%20%26%20React-success?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/course/microservices-with-node-js-and-react/)
-  [![Pull Shark](https://img.shields.io/badge/GitHub-3x%20Pull%20Shark%20Award-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivam-singh-au17)
-  [![Open Source](https://img.shields.io/badge/Open%20Source-10%2B%20Projects-4ecdc4?style=for-the-badge&logo=opensource.org&logoColor=white)](https://github.com/shivam-singh-au17)
-</div>
-
-<!-- Wave Animation -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=0,2,2,5,30&height=100&section=header" />
-
-<!-- GitHub Analytics Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">
-  Comprehensive GitHub Analytics
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">
-</h2>
-
-<div align="center">
-  <!-- GitHub Performance Dashboard -->
-  <h3>🔥 GitHub Performance Dashboard</h3>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-singh-au17&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-  
-  <!-- Language Distribution -->
-  <h3>💻 Language Distribution & Activity</h3>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-singh-au17&layout=compact&theme=tokyonight&hide_border=true&langs_count=12&cache_seconds=86400" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  
-  <!-- GitHub Trophies -->
-  <h3>🏆 GitHub Trophies</h3>
-  <img src="https://github-profile-trophy.vercel.app/?username=shivam-singh-au17&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4&cache_seconds=86400" alt="GitHub Trophies" />
-  
-  <!-- Contribution Graph -->
-  <h3>📈 Contribution Activity</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivam-singh-au17&theme=tokyo-night&hide_border=true&area=true&cache_seconds=86400" alt="Contribution Graph" />
-  
-  <!-- Detailed Analytics -->
-  <h3>📊 Detailed Analytics</h3>
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shivam-singh-au17&theme=tokyonight&cache_seconds=86400" alt="Repos per Language" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivam-singh-au17&theme=tokyonight&cache_seconds=86400" alt="Most Commit Language" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivam-singh-au17&theme=tokyonight&cache_seconds=86400" alt="Stats" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shivam-singh-au17&theme=tokyonight&utc_offset=5.5&cache_seconds=86400" alt="Productive Time" />
-      </td>
-    </tr>
-  </table>
-  
-  <!-- Profile Summary -->
-  <h3>🌟 Complete Profile Summary</h3>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivam-singh-au17&theme=tokyonight&cache_seconds=86400" alt="Profile Details" />
-  
-  <!-- Profile Metrics -->
-  <h3>📈 Profile Metrics</h3>
-  <img src="https://komarev.com/ghpvc/?username=shivam-singh-au17&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/shivam-singh-au17?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/shivam-singh-au17?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0e75b6" alt="Stars" />
-  
-  <!-- 3D Contribution Calendar -->
-  <h3>🎯 3D Contribution Calendar</h3>
-  <img src="https://github-readme-stats.vercel.app/api?username=shivam-singh-au17&show_icons=true&theme=radical&hide_border=true&bg_color=0,000000,130F40&title_color=FF6B6B&icon_color=4ECDC4&text_color=FFFFFF&cache_seconds=86400" alt="3D Stats" />
-</div>
-
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Connect Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-  Let's Connect & Collaborate
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-</h2>
-
-<div align="center">
-  <!-- Animated Social Links -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&color=58A6FF&center=true&width=800&lines=💼+Professional+Networking;🐦+Tech+Discussions;📝+Technical+Writing;📧+Direct+Communication;🧠+Problem+Solving+Challenges" alt="Connect Types" />
-  
-  <br><br>
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-singh-05050a1a0/)
-  [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/SHIVAMSINGH4458)
-  [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shivamsingh4458)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivamsingh4458@gmail.com)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/shivam-singh-au17/)
-</div>
-
-<!-- Philosophy Section -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="35">
-  Philosophy & Current Focus
-  <img src="https://media.giphy.com/media/gH3LO09IOiZIqePwv9/giphy.gif" width="35">
-</h2>
-
-<div align="center">
-  <!-- Philosophy Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=4000&color=FF6B6B&center=true&width=900&lines=💭+%22Building+scalable+systems+isn't+just+about+code%22;🚀+%22It's+about+creating+solutions+that+empower+businesses%22;🎯+%22Code%2C+learn%2C+improve%2C+repeat!%22;💡+%22Life+is+full+of+choices...choose+wisely!%22" alt="Philosophy" />
-  
-  <br><br>
-  
-  <!-- Current Focus -->
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <h4>🔬 Exploring</h4>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=12&duration=2000&color=4ECDC4&width=200&lines=Advanced+Kubernetes;Service+Mesh;Cloud+Native+Tech" alt="Exploring" />
-      </td>
-      <td align="center" width="25%">
-        <h4>📚 Learning</h4>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=12&duration=2000&color=FFD93D&width=200&lines=AI%2FML+Integration;Emerging+Frameworks;Best+Practices" alt="Learning" />
-      </td>
-      <td align="center" width="25%">
-        <h4>🤝 Contributing</h4>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=12&duration=2000&color=6BCF7F&width=200&lines=Open+Source;Developer+Community;Knowledge+Sharing" alt="Contributing" />
-      </td>
-      <td align="center" width="25%">
-        <h4>🎯 Building</h4>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=12&duration=2000&color=FF6B6B&width=200&lines=Scalable+Architecture;Next-Gen+Solutions;Innovation+Projects" alt="Building" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<!-- Fun Section -->
-<div align="center">
-  <h3>😄 Developer Humor Zone</h3>
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Jokes Card" />
-</div>
-
-<!-- Final CTA -->
-<div align="center">
-  <h3>🤝 Open to Opportunities</h3>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&color=58A6FF&center=true&width=700&lines=Always+interested+in+challenging+projects!;Let's+collaborate+and+build+amazing+things!;Open+to+exciting+opportunities+and+discussions!" alt="CTA" />
-  
-  <br><br>
-  
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" />
-</div>
-
-<!-- Animated Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontAlignY=65&desc=Let's%20build%20something%20amazing%20together%20🚀&descSize=16&descAlignY=50&descAlign=center&animation=twinkling" />
 </div>

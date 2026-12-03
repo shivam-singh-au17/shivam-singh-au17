@@ -21,6 +21,8 @@
 
 </div>
 
+<br/>
+
 <!-- ═══════════════════════════  TERMINAL  ═══════════════════════════ -->
 <p align="center">
   <img src="assets/terminal.svg" width="420" align="middle" alt="whoami: Shivam Singh, Technical Lead at Pixentech. Builds real-money game backends, wallets and payments that land exactly once." />
